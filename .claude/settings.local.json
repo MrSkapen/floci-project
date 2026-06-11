@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker info *)",
+      "Bash(sudo /opt/homebrew/Cellar/podman/5.8.2/bin/podman-mac-helper install)",
+      "Bash(podman machine *)",
+      "Bash(podman-compose build *)"
+    ]
+  }
+}
